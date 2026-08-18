@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
+import { InspectorDemo } from "@/components/InspectorDemo";
 
 export default function Home() {
   const [commandPaletteOpen, setCommandPaletteOpen] = useState(false);
@@ -12,6 +13,7 @@ export default function Home() {
       <Navbar onOpenCommandPalette={() => setCommandPaletteOpen(true)} />
       <main className="flex-1">
         <Hero />
+        <InspectorDemo />
       </main>
     </div>
   );
