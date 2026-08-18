@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+:root {
+  --background: #09090b;
+  --foreground: #fafafa;
+  --muted: #a1a1aa;
+  --muted-dark: #71717a;
+  --border-subtle: #18181b;
+  --border-muted: #27272a;
+  --border-active: #3f3f46;
+  --accent-emerald: #10b981;
+  --accent-amber: #f59e0b;
+  --accent-blue: #3b82f6;
+  --accent-red: #ef4444;
+}
+
+/* Matrix Mode Easter Egg Toggle */
+.matrix-mode {
+  --background: #040d06;
+  --foreground: #4ade80;
+  --muted: #22c55e;
+  --muted-dark: #15803d;
+  --border-subtle: #0f2d15;
+  --border-muted: #164e23;
+  --border-active: #22c55e;
+  --accent-emerald: #00ff66;
+  --accent-amber: #facc15;
+  --accent-blue: #38bdf8;
+  --accent-red: #f87171;
+}
+
+@theme {
+  --color-zinc-950: #09090b;
+  --color-zinc-900: #18181b;
+  --color-zinc-800: #27272a;
+  --color-zinc-700: #3f3f46;
+  --color-zinc-400: #a1a1aa;
+  --color-zinc-100: #fafafa;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-sans: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  selection-background-color: #27272a;
+  selection-color: #fafafa;
+}
+
+/* Custom subtle grid background pattern */
+.bg-grid-pattern {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(39, 39, 42, 0.4) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(39, 39, 42, 0.4) 1px, transparent 1px);
+}
+
+.bg-dot-pattern {
+  background-size: 24px 24px;
+  background-image: radial-gradient(circle, rgba(63, 63, 70, 0.4) 1px, transparent 1px);
+}
+
+/* Custom Industrial Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+
+/* Code Syntax Colors */
+.json-key { color: #60a5fa; }
+.json-string { color: #34d399; }
+.json-number { color: #f59e0b; }
+.json-boolean { color: #c084fc; }
+.json-null { color: #f43f5e; }
+
+.matrix-mode .json-key { color: #86efac; }
+.matrix-mode .json-string { color: #4ade80; }
+.matrix-mode .json-number { color: #facc15; }
+.matrix-mode .json-boolean { color: #a7f3d0; }
+
+/* Subtle scanning line effect */
+.scanline {
+  background: linear-gradient(
+    to bottom,
+    rgba(255,255,255,0),
+    rgba(255,255,255,0) 50%,
+    rgba(0, 0, 0, 0.2) 50%,
+    rgba(0, 0, 0, 0.2)
+  );
+  background-size: 100% 4px;
+}
+
